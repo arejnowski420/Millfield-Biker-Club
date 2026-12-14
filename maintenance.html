@@ -1,0 +1,82 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sets the character encoding and makes the webpage responsive on different devices -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the title displayed in the browser tab -->
+    <title>Maintenance - Millfield Biker Club</title>
+
+    <!-- Connects this webpage to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header containing the club logo, name and main navigation menu -->
+    <header>
+        <img src="images/logo.png" alt="Club Logo">
+        <h1>Millfield Biker Club</h1>
+
+        <!-- Navigation links allow users to move between the website pages -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="merchandise.html">Merchandise</a>
+            <a href="Services.html">Services</a>
+            <a href="News.html">News and Events</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Main section containing the motorcycle maintenance information and enquiry form -->
+    <main>
+        <h2>Motorcycle Maintenance</h2>
+
+        <!-- Allows users to return to the main services webpage -->
+        <a href="services.html">← Back to Services</a>
+
+        <!-- Briefly explains the maintenance service and encourages users to make an enquiry -->
+        <p>
+            Contact us to enquire about motorcycle maintenance,
+            general checks and repair requirements.
+        </p>
+
+        <!-- Form collects the user's details and maintenance requirements -->
+        <form action="#" method="post">
+
+            <h3>Request Maintenance</h3>
+
+            <!-- Required field for collecting the user's full name -->
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <!-- Email field checks that the user enters a valid email format -->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Optional field for identifying the user's motorcycle -->
+            <label for="registration">Motorcycle Registration:</label>
+            <input type="text" id="registration" name="registration">
+
+            <!-- Date picker allows the user to enter their preferred maintenance date -->
+            <label for="date">Preferred Date:</label>
+            <input type="date" id="date" name="date">
+
+            <!-- Text area allows users to describe the problem or work required -->
+            <label for="issue">Issue or Work Needed:</label>
+            <textarea id="issue" name="issue" rows="4" required></textarea>
+
+            <!-- Submit button allows the user to send their maintenance enquiry -->
+            <button type="submit">Submit Request</button>
+
+        </form>
+    </main>
+
+    <!-- Footer displayed at the bottom of the webpage with copyright information -->
+    <footer>
+        <p>&copy; 2026 Millfield Biker Club</p>
+    </footer>
+
+</body>
+</html>

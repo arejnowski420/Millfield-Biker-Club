@@ -1,0 +1,131 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sets the character encoding and allows the webpage to adjust to different screen sizes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the title displayed in the browser tab -->
+    <title>Contact Us - Millfield Biker Club</title>
+
+    <!-- Connects the webpage to the shared CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header containing the club logo, name and main navigation menu -->
+    <header>
+        <img src="images/logo.png" alt="Club Logo">
+        <h1>Millfield Biker Club</h1>
+
+        <!-- Navigation links allow users to access the different website pages -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="merchandise.html">Merchandise</a>
+            <a href="Services.html">Services</a>
+            <a href="News.html">News and Events</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Main content area containing the contact details, enquiry form and map -->
+    <main>
+        <h2>Contact Us</h2>
+
+        <!-- Introduction encouraging visitors to contact the club with questions or enquiries -->
+        <p>
+            Have a question or want to find out more about
+            Millfield Biker Club? Get in touch using the form below.
+        </p>
+
+        <!-- Section displaying the club's available contact information -->
+        <section>
+            <h3>Contact Information</h3>
+            <p>Email: info@millfieldbikerclub.example</p>
+            <p>Phone: Contact number to be added</p>
+            <p>Location: Northern Ireland</p>
+        </section>
+
+        <!-- Contact form allows visitors to enter their details and send an enquiry -->
+        <section>
+            <h3>Contact Form</h3>
+
+            <!-- Form uses POST to submit the information entered by the visitor -->
+            <form action="#" method="post">
+
+                <!-- Required field for collecting the visitor's name -->
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <!-- Number field allows visitors to enter their age, with minimum and maximum limits -->
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="1" max="120">
+
+                <!-- Email field checks that the visitor enters a valid email format -->
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <!-- Telephone field allows visitors to provide a contact number -->
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone">
+
+                <!-- Larger text area allows visitors to explain their enquiry or question -->
+                <label for="message">How Can We Help?</label>
+                <textarea id="message" name="message"
+                          rows="5" required></textarea>
+
+                <!-- Submit button allows visitors to submit their contact information and message -->
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+        <!-- Location section helps visitors find the club's meeting location -->
+        <section>
+
+            <h2>Find Us</h2>
+
+            <!-- Provides information about where the club meets -->
+            <p>
+                You can find us at Granny Annies in Belfast.
+                Use the map below to find our location.
+            </p>
+
+            <!-- Map container holds the embedded Google Maps location -->
+            <div class="map-container">
+
+                <!-- Embedded Google Map displays Granny Annies in Belfast -->
+                <iframe src="https://maps.google.com/maps?q=Granny%20Annies%2C%2081%20Chichester%20Street%2C%20Belfast%20BT1%204JE&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy">
+                </iframe>
+
+            </div>
+
+            <!-- Displays the full address of the club's meeting location -->
+            <p>
+                <strong>Address:</strong>
+                81 Chichester Street, Belfast, BT1 4JE
+            </p>
+
+            <!-- Opens Google Maps in a new browser tab and provides directions to the location -->
+            <p>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Granny+Annies%2C+81+Chichester+Street%2C+Belfast+BT1+4JE"
+                   target="_blank">
+                    Get Directions
+                </a>
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer displayed at the bottom of the webpage with copyright information -->
+    <footer>
+        <p>&copy; 2026 Millfield Biker Club</p>
+    </footer>
+
+</body>
+</html>

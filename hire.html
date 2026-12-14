@@ -1,0 +1,86 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Sets the character encoding and allows the webpage to adjust to different screen sizes -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the title displayed in the browser tab -->
+    <title>Motorcycle Hire - Millfield Biker Club</title>
+
+    <!-- Links the webpage to the shared CSS stylesheet for consistent styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header containing the club logo, website name and navigation menu -->
+    <header>
+        <img src="images/logo.png" alt="Club Logo">
+        <h1>Millfield Biker Club</h1>
+
+        <!-- Navigation links allow users to access the different website pages -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="merchandise.html">Merchandise</a>
+            <a href="Services.html">Services</a>
+            <a href="News.html">News and Events</a>
+            <a href="ContactUs.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Main content area containing the motorcycle hire information and enquiry form -->
+    <main>
+        <h2>Motorcycle Hire</h2>
+
+        <!-- Link allows users to return to the main services page -->
+        <a href="services.html">← Back to Services</a>
+
+        <!-- Introduction explaining how users can enquire about hiring a motorcycle -->
+        <p>
+            Interested in hiring a motorcycle?
+            Complete the form below to send us an enquiry.
+        </p>
+
+        <!-- Form collects the user's contact details and motorcycle hire preferences -->
+        <form action="#" method="post">
+
+            <h3>Request Motorcycle Hire</h3>
+
+            <!-- Required field for entering the user's name -->
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <!-- Email input checks that the entered address follows a valid email format -->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Optional field where users can specify their preferred motorcycle -->
+            <label for="preference">Motorcycle Preference:</label>
+            <input type="text" id="preference" name="preference">
+
+            <!-- Date picker allows users to choose when they want to collect the motorcycle -->
+            <label for="pickup">Pickup Date:</label>
+            <input type="date" id="pickup" name="pickup" required>
+
+            <!-- Date picker collects the date when the motorcycle will be returned -->
+            <label for="return">Return Date:</label>
+            <input type="date" id="return" name="return" required>
+
+            <!-- Optional text area allows users to provide any additional information -->
+            <label for="notes">Additional Notes:</label>
+            <textarea id="notes" name="notes"></textarea>
+
+            <!-- Submit button allows users to submit their motorcycle hire enquiry -->
+            <button type="submit">Submit Request</button>
+
+        </form>
+    </main>
+
+    <!-- Footer displays the club's copyright information -->
+    <footer>
+        <p>&copy; 2026 Millfield Biker Club</p>
+    </footer>
+
+</body>
+</html>

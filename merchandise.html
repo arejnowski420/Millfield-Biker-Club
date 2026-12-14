@@ -1,0 +1,236 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Sets the browser tab title to identify the merchandise page -->
+    <title>Merchandise - Millfield Biker Club</title>
+
+    <!-- Links the external CSS stylesheet to keep the website's design consistent -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER: Displays the club branding, logo and slogan to create a recognisable identity -->
+    <header>
+        <img src="images/logo.png" alt="Millfield Biker Club Logo">
+        <h1>Millfield Biker Club</h1>
+    </header>
+
+    <!-- NAVIGATION BAR: Allows visitors to move between the different website pages -->
+    <nav>
+        <a href="index.html">Home</a> <!-- Opens the homepage -->
+        <a href="merchandise.html">Merchandise</a> <!-- Opens the current merchandise page -->
+        <a href="Services.html">Services</a> <!-- Opens the services page -->
+        <a href="News.html">News & Events</a> <!-- Opens club news and upcoming events -->
+        <a href="ContactUs.html">Contact</a> <!-- Opens the contact page -->
+    </nav>
+
+    <!-- MAIN CONTENT: Contains the merchandise information, product catalogue and purchasing options -->
+    <main>
+
+        <section>
+
+            <!-- MERCHANDISE INTRODUCTION: Introduces the online shop and explains what customers can purchase -->
+            <h2>Our Merchandise</h2>
+
+            <p>
+                Welcome to the Millfield Biker Club merchandise shop!
+                Browse our collection of clothing and accessories.
+                Show your support for the club with our official merchandise.
+            </p>
+
+            <!-- PRODUCT CATALOGUE: Introduces the range of products available to customers -->
+            <h3>Available Products</h3>
+
+            <!-- PRODUCT GRID: Uses CSS grid styling to arrange products into a catalogue layout -->
+            <div class="product-grid">
+
+                <!-- PRODUCT 1: Displays the club T-shirt, its image, description, price and selection button -->
+                <div class="product">
+                    <img src="images/shirt.png" alt="Club T-shirt">
+                    <h3>Club T-shirt</h3>
+                    <p>A comfortable T-shirt featuring our club design.</p>
+                    <p><strong>£20.00</strong></p>
+                    <button type="button" class="product-select">Select Product</button>
+                </div>
+
+                <!-- PRODUCT 2: Displays the club hoodie with its product information and selection option -->
+                <div class="product">
+                    <img src="images/hoodie.png" alt="Club Hoodie">
+                    <h3>Club Hoodie</h3>
+                    <p>A warm hoodie perfect for everyday use.</p>
+                    <p><strong>£35.00</strong></p>
+                    <button type="button" class="product-select">Select Product</button>
+                </div>
+
+                <!-- PRODUCT 3: Displays the club cap with its image, description and price -->
+                <div class="product">
+                    <img src="images/hat.png" alt="Club Cap">
+                    <h3>Club Cap</h3>
+                    <p>A stylish cap displaying the club logo.</p>
+                    <p><strong>£15.00</strong></p>
+                    <button type="button" class="product-select">Select Product</button>
+                </div>
+
+                <!-- PRODUCT 4: Displays the black leather-style club jacket and allows customers to select it -->
+                <div class="product">
+                    <img src="images/jacket.png" alt="Black Leather Club Jacket">
+                    <h3>Club Jacket</h3>
+                    <p>A black leather-style jacket featuring the club logo.</p>
+                    <p><strong>£50.00</strong></p>
+                    <button type="button" class="product-select">Select Product</button>
+                </div>
+
+                <!-- PRODUCT 5: Displays the branded club mug with its description and price -->
+                <div class="product">
+                    <img src="images/mug.png" alt="Club Mug">
+                    <h3>Club Mug</h3>
+                    <p>A branded mug for enjoying your favourite drink.</p>
+                    <p><strong>£10.00</strong></p>
+                    <button type="button" class="product-select">Select Product</button>
+                </div>
+
+                <!-- PRODUCT 6: Displays the club keyring as an additional merchandise option -->
+                <div class="product">
+                    <img src="images/keychain.png" alt="Club Keyring">
+                    <h3>Club Keyring</h3>
+                    <p>A small accessory featuring the club identity.</p>
+                    <p><strong>£5.00</strong></p>
+                    <button type="button" class="product-select">Select Product</button>
+                </div>
+
+            </div>
+
+            <!-- SELECTION MESSAGE: Provides feedback to customers by displaying how many products they have selected -->
+            <p id="selectionMessage">No products selected yet.</p>
+
+            <!-- PAYMENT BUTTON: Allows customers to proceed to the payment page after selecting their products -->
+            <button type="button" id="paymentButton">
+                Continue to Payment
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Displays copyright information and the club slogan at the bottom of the page -->
+    <footer>
+        <p>&copy; 2026 Millfield Biker Club. All Rights Reserved.</p>
+        <p>Ride Together. Stay Together.</p>
+    </footer>
+
+    <!-- JAVASCRIPT: Adds interactive features to the merchandise catalogue, allowing customers to select products and continue to payment -->
+    <script>
+
+        // Finds all the individual products displayed in the merchandise catalogue
+        var products = document.querySelectorAll(".product");
+
+        // Goes through each product and adds a selection function to its button
+        products.forEach(function (product) {
+
+            // Finds the selection button belonging to the current product
+            var button = product.querySelector(".product-select");
+
+            // Runs this function whenever a customer clicks the product selection button
+            button.onclick = function () {
+
+                // Checks whether the customer has already selected this product
+                if (product.classList.contains("selected")) {
+
+                    // Removes the selected status if the customer clicks the button again
+                    product.classList.remove("selected");
+
+                    // Changes the button text back to allow the product to be selected again
+                    button.textContent = "Select Product";
+
+                } else {
+
+                    // Adds a selected status to the product when the customer chooses it
+                    product.classList.add("selected");
+
+                    // Changes the button text to show that the product has been selected
+                    button.textContent = "Selected";
+
+                }
+
+                // Updates the selection message to show the current number of selected products
+                updateMessage();
+
+            };
+
+        });
+
+        // FUNCTION: Updates the message displayed underneath the product catalogue
+        function updateMessage() {
+
+            // Finds all products which currently have the selected status
+            var selected = document.querySelectorAll(".product.selected");
+
+            // Checks whether the customer has selected any products
+            if (selected.length == 0) {
+
+                // Displays a message if no products have been selected
+                document.getElementById("selectionMessage").textContent =
+                    "No products selected yet.";
+
+            } else {
+
+                // Displays the total number of products currently selected
+                document.getElementById("selectionMessage").textContent =
+                    selected.length + " product(s) selected.";
+
+            }
+
+        }
+
+        // PAYMENT FUNCTION: Handles the process of moving selected products to the payment page
+        document.getElementById("paymentButton").onclick = function () {
+
+            // Finds all products that the customer has selected
+            var selected = document.querySelectorAll(".product.selected");
+
+            // Checks whether the customer has selected at least one product
+            if (selected.length == 0) {
+
+                // Displays a warning if the customer tries to continue without selecting anything
+                alert("Please select at least one product before continuing.");
+
+                // Stops the payment process until a product has been selected
+                return;
+
+            }
+
+            // Creates the payment page URL and prepares it to receive the selected product names
+            var paymentURL = "payments.html?";
+
+            // Goes through every selected product to add its name to the payment page URL
+            selected.forEach(function (product, index) {
+
+                // Retrieves the product name from the selected product's heading
+                var productName = product.querySelector("h3").textContent;
+
+                // Adds an ampersand between product details when more than one product is selected
+                if (index > 0) {
+                    paymentURL = paymentURL + "&";
+                }
+
+                // Adds the selected product name to the URL and encodes it to handle spaces and special characters
+                paymentURL = paymentURL + "product=" +
+                    encodeURIComponent(productName);
+
+            });
+
+            // Redirects the customer to the payment page with their selected products included in the URL
+            window.location.href = paymentURL;
+
+        };
+
+    </script>
+
+</body>
+</html>
